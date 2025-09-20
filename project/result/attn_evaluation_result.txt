@@ -1,0 +1,4 @@
+BiLSTM+SelfAttention模型测试结果
+测试集样本数: 1821
+准确率 (Accuracy): 0.8007
+F1分数 (F1-Score): 0.7946
